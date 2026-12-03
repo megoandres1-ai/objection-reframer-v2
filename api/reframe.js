@@ -44,7 +44,7 @@ Respond ONLY with valid JSON. No preamble, no markdown fences.`;
         'anthropic-version': '2023-06-01',
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5',
+        model: 'claude-sonnet-5-5',
         max_tokens: 1200,
         system: SYSTEM,
         messages: [{ role: 'user', content: objection }],
