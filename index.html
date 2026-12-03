@@ -511,7 +511,7 @@ function submitGate() {
     alert('Please enter a valid email.');
     return;
   }
-  // TODO: wire to your email provider (Mailchimp, ConvertKit, etc.)
+  // Leads are sent to GHL by /api/subscribe (webhook URL lives in Vercel as GHL_WEBHOOK_URL)
   // Example: fetch('/api/subscribe', { method: 'POST', body: JSON.stringify({ email }) })
   fetch('/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }), keepalive: true }).catch(() => {});
   gateSubmitted = true;
