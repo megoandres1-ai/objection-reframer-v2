@@ -513,7 +513,7 @@ function submitGate() {
   }
   // TODO: wire to your email provider (Mailchimp, ConvertKit, etc.)
   // Example: fetch('/api/subscribe', { method: 'POST', body: JSON.stringify({ email }) })
-  console.log('New lead:', email);
+  fetch('/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }), keepalive: true }).catch(() => {});
   gateSubmitted = true;
   document.getElementById('gate').innerHTML = '<p style="color: var(--miner); font-size: 14px; padding: 8px 0;">✓ You\'re in! Keep going ↓</p>';
   analyze(); // resume
