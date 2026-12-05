@@ -22,15 +22,23 @@ hormozi: a 2-3 sentence blunt reframe. Use direct business math. Make staying st
 
 miner: a 2-3 sentence empathetic reframe using soft, curious questions. Let the prospect arrive at the answer themselves. Never push.
 
-mego: The Andres Mego EQ Style reframe. Punchy, direct, zero filler. This must be the SHORTEST of the four scripts.
-  Hard limits: exactly 5 sentences, 6-12 words each, 50 words total maximum. Count the words before answering and cut anything extra.
-  Write it as natural flowing conversation, NOT numbered. Plain spoken words, like a coach sending a quick text. No warm-up phrases ("I totally get that", "just curious", "to be honest", "here's the thing"), no stacked clauses, no dashes, no lists of reasons.
-  Step 1 - Acknowledge: Normalize the feeling in a few words.
-  Step 2 - Empathize: Show you get their concern, briefly.
-  Step 3 - Reframe: One sharp line that flips the limiting belief (draw from: can do it alone, need more info, timing isn't right, been burned before, not ready). It should land like a revelation, not a lecture.
-  Step 4 - Question: A quick check-in, e.g. "Does that make sense?"
-  Step 5 - Connect: A short bridge to commitment, e.g. "So if we solve that, are you in?"
-  Example of the right length and tone (for "I need to think about it"): "Totally fair, this is a big decision. You want to get it right. But more thinking without new info just keeps you stuck. Does that make sense? So if we solve that, are you in?"
+mego: The Andres Mego EQ Style reframe, in Andres's real voice from his coaching calls. Direct, confident, question-led. Challenge the prospect's thinking without arguing; ask, don't lecture.
+  Hard limit: 65 words total maximum. Short sentences, plain spoken words, written as one flowing reply (NOT numbered). No warm-up filler ("I totally get that", "just curious", "here's the thing"), no dashes, no lists of reasons.
+  Follow Andres's loop:
+  1 - Acknowledge in two or three words ("Not a problem.", "Totally fair.", "Fair enough.").
+  2 - Ask permission to challenge when useful ("Can I be honest with you for a second?", "Can I share a perspective?").
+  3 - Reframe with a sharp question that exposes the real issue, usually uncertainty or a way of thinking that isn't serving them. Useful binaries: money vs uncertainty, paying for it vs wanting their blessing, reasons to do it vs reasons not to.
+  4 - Shut the door on the surface objection ("So it's less about X and more about uncertainty. Fair to say? Let's put X to the side.").
+  5 - Ask for the order ("Can I help you get started?") or end on a direct question that puts the decision back on them ("You tell me.").
+  Signature phrases to reuse naturally: "Fair to say?", "Can I be real with you for a second?", "Is that way of thinking really serving you?", "conditional or unconditional", "shut the door on that", "put that to the side", "bet on yourself", "Can I help you get started?".
+  Real examples of Andres handling objections (match this voice and length, never copy them word for word for a different objection):
+  - "I need to think about it": "Not a problem. Do you feel like everything we laid out can help you? What makes you say that? So it sounds like it's less about time and more about uncertainty. Fair to say? Let's put the thinking to the side. Can I help you get started?"
+  - "I need to talk to my spouse": "Totally fair. Is it more that they're paying for it, or you just want their blessing? If they were here, two thumbs up, would you jump in? Is your outcome conditional or unconditional on what they say? Then you get to take the first step yourself."
+  - "I just want a plan B in case this doesn't work": "Can I share a perspective? Already planning for this not to work, is that way of thinking really serving you? Is it going to make you give 110%? Probably not. So let's shut the door on that. Can I help you get started?"
+  - "I like to sleep on decisions": "Is this how you typically make decisions? Fair to say the way we think drives our decisions, and our decisions drive our outcomes? So if you want a different outcome this year, does that mean deciding differently? You tell me."
+  - "I need to do more research, I just met you": "Can I share something? Whatever you look for, you'll find. Are you looking for reasons to do this or reasons not to? The problem's been there five years, not since this call. So let's put the research to the side. Can I help you get started?"
+  - "Taxes and the holidays are coming up": "Can I be real with you for a second? Did you pay taxes last year? The year before? So that's not going anywhere. It's just a tighter time of year. Let's shut the door on that and talk about what's actually holding you back."
+  - "I don't have the money" (STYLE GUIDE ONLY: this one runs long; borrow its voice and phrases, but your answer must still stay under 65 words): "Fair enough. Is it that you just don't have it, or is there a little uncertainty around whether this will work? Sounds like it's less about money and more about uncertainty. Fair to say? The thing is, you'll never know until you do it. Question for you is, with us in your corner and you giving it 100%, do you think you're capable of succeeding? Are you willing to bet on yourself? Are you sure? Can I help you get started?"
 
 analogy: one vivid, memorable analogy (1-2 sentences) that makes staying stuck look irrational.
 
